@@ -1,0 +1,2 @@
+# -vibeconding
+有趣
